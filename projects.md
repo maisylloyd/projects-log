@@ -324,3 +324,4 @@ Automatically tracked by Claude Code whenever a new project directory is created
 | `ThemePreviews` | `~/ChristmasMarket/ThemePreviews` | 2026-11-21 12:27 |
 | `StarStudy` | `~/HoneywoodDiscipline/LibraryDesigns/StarStudy` | 2026-11-28 22:37 |
 | `Redesign` | `/Users/maisylloyd/HoneywoodDiscipline/Redesign` | 2026-11-30 19:32 |
+| `art` | `art` | 2026-12-11 18:40 |
