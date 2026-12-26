@@ -329,3 +329,4 @@ Automatically tracked by Claude Code whenever a new project directory is created
 | `kw` | `/private/tmp/claude-501/s/656819477382/scratchpad/kw` | 2026-12-25 23:18 |
 | `$S` | `$S` | 2026-12-26 10:06 |
 | `old` | `../old` | 2026-12-26 11:22 |
+| `build` | `/private/tmp/claude-501/s/656819477382/scratchpad/build` | 2026-12-26 11:38 |
